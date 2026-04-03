@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- ===================================
+     NAVIGATION
+=================================== -->
+<nav id="navbar">
+  <div class="container nav-inner">
+    <a href="#hero" class="nav-logo">
+      <div class="logo-icon"><i class="fa-solid fa-flask-vial"></i></div>
+       Your Business Consultant
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#testimonials">Clients</a></li>
+      <li><a href="#generator">Generator</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="#generator" class="btn btn-primary"><i class="fa-solid fa-wand-magic-sparkles"></i> Generate Plan</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="toggleMenu()">About</a>
+    <a href="#services" onclick="toggleMenu()">Services</a>
+    <a href="#why" onclick="toggleMenu()">Why Us</a>
+    <a href="#testimonials" onclick="toggleMenu()">Clients</a>
+    <a href="#generator" onclick="toggleMenu()">Business Plan Generator</a>
+  </div>
+</nav>
+
+<!-- ===================================
+     HERO
+=================================== -->
+<section id="hero">
+  <div class="bg-grid"></div>
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Now with AI Business Plan Generation
+      </div>
+      <h1 class="hero-title">
+        Building <span class="highlight">Smart Solutions</span><br />
+        for Modern Businesses
+      </h1>
+      <p class="hero-subtitle">
+        Your Business Consultant empowers startups and enterprises with cutting-edge strategy, data intelligence, and tech solutions — turning vision into measurable results.
+      </p>
+      <div class="hero-actions">
+        <a href="#generator" class="btn btn-primary">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          Generate Your Business Plan
+        </a>
+        <a href="#about" class="btn btn-outline">
+          <i class="fa-solid fa-circle-play"></i>
+          Learn More
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item"><h3>100+</h3><p>Clients Served</p></div>
+        <div class="stat-item"><h3>95%</h3><p>Success Rate</p></div>
+        <div class="stat-item"><h3>4+</h3><p>Years Experience</p></div>
+        <div class="stat-item"><h3>20+</h3><p>Countries Reached</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================
+     ABOUT
+=================================== -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-card-main">
+          <div class="about-icon-grid">
+            <div class="about-icon-cell"><i class="fa-solid fa-chart-line"></i>Strategy</div>
+            <div class="about-icon-cell"><i class="fa-solid fa-database"></i>Data</div>
+            <div class="about-icon-cell"><i class="fa-solid fa-server"></i>IT</div>
+            <div class="about-icon-cell"><i class="fa-solid fa-lightbulb"></i>Innovation</div>
+            <div class="about-icon-cell"><i class="fa-solid fa-users"></i>Training</div>
+            <div class="about-icon-cell"><i class="fa-solid fa-rocket"></i>Growth</div>
+          </div>
+          <p style="color:var(--gray-300);font-size:.88rem;line-height:1.7;">
+            We are a team of passionate technologists and business strategists committed to building the digital future of your enterprise.
+          </p>
+          <div class="about-badge-float">
+            <div style="font-size:1.5rem;">🏆</div>
+            Top 10<br/>Tech Consultancy<br/>2026
+          </div>
+        </div>
+      </div>
+      <div class="about-content reveal reveal-delay-2">
+        <div class="section-label"><i class="fa-solid fa-circle-info"></i> About Us</div>
+        <h2 class="section-title">We Don't Just Consult — <span>We Transform</span></h2>
+        <p class="section-subtitle">
+          Founded with a mission to bridge the gap between cutting-edge technology and real business needs, Your Business Consultant delivers measurable, lasting impact.
+        </p>
+        <ul class="about-list">
+          <li><i class="fa-solid fa-check-circle"></i> Deep expertise across fintech, healthtech, e-commerce, and enterprise sectors</li>
+          <li><i class="fa-solid fa-check-circle"></i> Data-driven strategies tailored to your specific market and stage</li>
+          <li><i class="fa-solid fa-check-circle"></i> End-to-end execution: from planning to deployment and scale</li>
+          <li><i class="fa-solid fa-check-circle"></i> AI-powered business intelligence to accelerate decision-making</li>
+          <li><i class="fa-solid fa-check-circle"></i> Transparent communication and partnership-first approach</li>
+        </ul>
+        <a href="#generator" class="btn btn-primary" style="margin-top:28px;">
+          <i class="fa-solid fa-arrow-right"></i> Start Your Journey
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================
+     SERVICES
+=================================== -->
+<section id="services">
+  <div class="container">
+    <div class="services-header">
+      <div class="section-label"><i class="fa-solid fa-grid-2"></i> What We Do</div>
+      <h2 class="section-title">Services Built for <span>Business Growth</span></h2>
+      <p class="section-subtitle">From strategy to execution, we offer a comprehensive suite of consultancy services that drive real impact.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon"><img src="Bussiness strategy.jpg" alt="" srcset=""></div>
+        <h3>Business Strategy</h3>
+        <p>Develop winning market entry strategies, competitive positioning frameworks, and long-term growth roadmaps that align with your vision.</p>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon" style="background:linear-gradient(135deg,#f59e0b,#ef4444)">
+    <img src="data.jpg" alt="">
+        </div>
+        <h3>Data Analysis & BI</h3>
+        <p>Transform raw data into actionable intelligence. We build custom dashboards, predictive models, and KPI frameworks that drive smarter decisions.</p>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon" 
+        style="background:linear-gradient(135deg,#6366f1,#8b5cf6)">
+        <img src="it con.jpg" alt="">
+        
+      </div>
+        <h3>IT Consulting</h3>
+        <p>Architecture design, cloud migration, cybersecurity, and digital infrastructure built to scale. We modernize your tech stack for tomorrow's demands.</p>
+     
+      </div>
+
+      <div class="service-card reveal reveal-delay-3">
+        <div class="service-icon" style="background:linear-gradient(135deg,#10b981,#0ea5e9)">
+          <img src="cooperate.jpg" alt="">
+        </div>
+
+        <h3>Corporate Training</h3>
+        <p>Upskill your team with hands-on workshops in digital transformation, agile methodology, AI adoption, and leadership development.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"
+         style="background:linear-gradient(135deg,#ec4899,#f43f5e)">
+         <i class="fa-solid fa-robot"></i></div>
+        <h3>AI Integration</h3>
+        <p>Integrate AI and machine learning into your operations to automate workflows, reduce costs, and unlock new revenue streams.</p>
+      </div>
+      <div class=>"service-card reveal reveal-delay-1">
+        <div class="service-icon" style="background:linear-gradient(135deg,#f97316,#eab308)"><i class="fa-solid fa-seedling"></i></div>
+        <h3>Startup Launchpad</h3>
+        <p>From idea validation to investor-ready pitch decks and MVPs — we walk alongside founders every step of the journey to market.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================
+     WHY CHOOSE US
+=================================== -->
+<section id="why">
+  <div class="container">
+    <div class="why-grid">
+      <div>
+        <div class="section-label"><i class="fa-solid fa-trophy"></i> Why Choose Us</div>
+        <h2 class="section-title"><span>Your Business Consultant Advantage</span></h2>
+        <p class="section-subtitle" style="margin-bottom:28px;">We don't believe in one-size-fits-all. Every engagement is custom-built around your unique goals.</p>
+        <div class="why-features">
+          <div class="why-item reveal">
+            <div class="why-num">01</div>
+            <div>
+              <h4>Results-First Philosophy</h4>
+              <p>We measure success by your outcomes — revenue growth, cost savings, and operational efficiency are our KPIs, not hours billed.</p>
+            </div>
+          </div>
+          <div class="why-item reveal reveal-delay-1">
+            <div class="why-num">02</div>
+            <div>
+              <h4>Senior-Only Consultants</h4>
+              <p>No junior bait-and-switch. Every client works directly with senior consultants who bring 10+ years of hands-on experience.</p>
+            </div>
+          </div>
+          <div class="why-item reveal reveal-delay-2">
+            <div class="why-num">03</div>
+            <div>
+              <h4>Proprietary AI Tooling</h4>
+              <p>We leverage our own AI-powered analytics and business modelling tools to deliver insights faster and with greater precision.</p>
+            </div>
+          </div>
+          <div class="why-item reveal reveal-delay-3">
+            <div class="why-num">04</div>
+            <div>
+              <h4>Agile & Transparent</h4>
+              <p>Real-time dashboards, weekly check-ins, and zero surprises. You always know exactly where your engagement stands.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="why-visual reveal reveal-delay-2">
+        <div class="why-big-stat">98%</div>
+        <div class="why-stat-label">Client Satisfaction Score</div>
+        <div class="why-mini-stats">
+          <div class="mini-stat"><h4>2.5×</h4><p>Average ROI Delivered</p></div>
+          <div class="mini-stat"><h4>60d</h4><p>Avg. Time to Insight</p></div>
+          <div class="mini-stat"><h4>50+</h4><p>Industries Served</p></div>
+          <div class="mini-stat"><h4>24/7</h4><p>Client Support</p></div>
+        </div>
+        <p style="color:var(--gray-500);font-size:.78rem;margin-top:20px;">Based on post-engagement surveys from 2021–2026.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================
+     TESTIMONIALS
+=================================== -->
+<section id="testimonials">
+  <div class="container">
+    <div class="testimonials-header">
+      <div class="section-label"><i class="fa-solid fa-comments"></i> Client Stories</div>
+      <h2 class="section-title">Trusted by <span>Industry Leaders</span></h2>
+      <p class="section-subtitle" style="margin:12px auto 0;">Don't take our word for it — here's what our clients say after working with us.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">" Your Business Consultant completely transformed our market entry strategy for East Africa. Within 8 months we tripled our revenue pipeline. Their data team is world-class."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">AK</div>
+          <div>
+            <h5>Amara Kofi</h5>
+            <p>CEO, NovaPay Africa</p>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-delay-1">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"The business plan generator and consultancy service helped us raise $2M in seed funding. The quality of their strategic output is like nothing I've seen from other firms."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#f59e0b,#ef4444)">SR</div>
+          <div>
+            <h5>Sara Rashid</h5>
+            <p>Founder, MediTrack Solutions</p>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-delay-2">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Their IT consulting arm modernised our entire infrastructure in 90 days. Cloud costs dropped 40%, uptime hit 99.9%. Genuinely exceptional team and communication."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#6366f1,#8b5cf6)">JO</div>
+          <div>
+            <h5>James Okafor</h5>
+            <p>CTO, LogiStack Nigeria</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================
+     BUSINESS PLAN GENERATOR
+=================================== -->
+<section id="generator">
+  <div class="glow glow glow-g1"></div>
+  <div class="glow glow glow-g2"></div>
+  <div class="container">
+    <div class="gen-header reveal">
+      <div class="section-label"><i class="fa-solid fa-wand-magic-sparkles"></i> AI-Powered</div>
+      <h2 class="section-title">Business Plan <span>Generator</span></h2>
+      <p class="section-subtitle">Fill in your business details below and get a comprehensive, investor-ready business plan in seconds.</p>
+    </div>
+
+    <!-- Step Progress -->
+    <div class="step-progress" id="stepProgress">
+      <div class="step-dot active" id="dot-1">
+        <div class="dot-circle">1</div>
+        <span>Business Info</span>
+      </div>
+      <div class="step-line" id="line-1"></div>
+      <div class="step-dot" id="dot-2">
+        <div class="dot-circle">2</div>
+        <span>Market & Goals</span>
+      </div>
+      <div class="step-line" id="line-2"></div>
+      <div class="step-dot" id="dot-3">
+        <div class="dot-circle">3</div>
+        <span>Financials</span>
+      </div>
+      <div class="step-line" id="line-3"></div>
+      <div class="step-dot" id="dot-4">
+        <div class="dot-circle">4</div>
+        <span>Generate</span>
+      </div>
+    </div>
+
+    <!-- Form Card -->
+    <div class="form-card">
+
+      <!-- STEP 1 -->
+      <div class="step-pane active" id="step-1">
+        <div class="step-title">Tell us about your business</div>
+        <p class="step-desc">We need some basic information to craft a tailored business plan for you.</p>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Business Name <span class="req">*</span></label>
+            <input type="text" class="form-control" id="bizName" placeholder="e.g. NovaTech Solutions" />
+            <span class="error-msg">Business name is required.</span>
+          </div>
+        </div>
+        <div class="form-row two-col">
+          <div class="form-group">
+            <label>Business Type <span class="req">*</span></label>
+            <select class="form-control" id="bizType">
+              <option value="">Select type...</option>
+              <option>Startup</option>
+              <option>SME</option>
+              <option>Enterprise</option>
+              <option>Non-Profit</option>
+              <option>Freelance / Solo</option>
+              <option>E-Commerce</option>
+              <option>SaaS</option>
+              <option>Service Business</option>
+            </select>
+            <span class="error-msg">Please select a business type.</span>
+          </div>
+          <div class="form-group">
+            <label>Industry <span class="req">*</span></label>
+            <select class="form-control" id="bizIndustry">
+              <option value="">Select industry...</option>
+              <option>Technology</option>
+              <option>Finance & Fintech</option>
+              <option>Healthcare & Healthtech</option>
+              <option>E-Commerce & Retail</option>
+              <option>Education & EdTech</option>
+              <option>Agriculture & AgriTech</option>
+              <option>Logistics & Supply Chain</option>
+              <option>Real Estate</option>
+              <option>Manufacturing</option>
+              <option>Media & Entertainment</option>
+              <option>Energy & CleanTech</option>
+              <option>Food & Beverage</option>
+              <option>Other</option>
+            </select>
+            <span class="error-msg">Please select an industry.</span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Business Description <span class="req">*</span></label>
+            <textarea class="form-control" id="bizDesc" rows="4" placeholder="Describe your product or service, what problem it solves, and what makes it unique..."></textarea>
+            <span class="error-msg">Please provide a description.</span>
+          </div>
+        </div>
+        <div class="form-nav">
+          <div></div>
+          <button class="btn btn-primary" onclick="nextStep(1)">Next Step <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="step-pane" id="step-2">
+        <div class="step-title">Market & Goals</div>
+        <p class="step-desc">Help us understand your customers and what you're aiming to achieve.</p>
+        <div class="form-row two-col">
+          <div class="form-group">
+            <label>Target Market <span class="req">*</span></label>
+            <input type="text" class="form-control" id="bizTarget" placeholder="e.g. SMEs in Nigeria, 25–45 professionals" />
+            <span class="error-msg">Target market is required.</span>
+          </div>
+          <div class="form-group">
+            <label>Business Location <span class="req">*</span></label>
+            <input type="text" class="form-control" id="bizLocation" placeholder="e.g. Lagos, Nigeria" />
+            <span class="error-msg">Location is required.</span>
+             
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Business Goals <span class="req">*</span></label>
+            <textarea class="form-control" id="bizGoals" rows="3" placeholder="What are your short-term and long-term business goals? (e.g. reach 1000 customers in 6 months, expand to 3 cities in Year 2)"></textarea>
+            <span class="error-msg">Please describe your goals.</span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Key Challenges <span style="color:var(--gray-500);font-weight:400;">(optional)</span></label>
+            <textarea class="form-control" id="bizChallenges" rows="3" placeholder="What obstacles or challenges are you facing or anticipating?"></textarea>
+          </div>
+        </div>
+        <div class="form-nav">
+          <button class="btn btn-outline" onclick="prevStep(2)"><i class="fa-solid fa-arrow-left"></i> Back</button>
+          <button class="btn btn-primary" onclick="nextStep(2)">Next Step <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="step-pane" id="step-3">
+        <div class="step-title">Financial Details</div>
+        <p class="step-desc">Provide financial parameters so we can build a realistic financial plan.</p>
+        <div class="form-row two-col">
+          <div class="form-group">
+            <label>Startup Capital (USD) <span class="req">*</span></label>
+            <input type="number" class="form-control" id="bizCapital" min="0" placeholder="e.g. 50000" />
+            <span class="error-msg">Please enter your startup capital.</span>
+          </div>
+          <div class="form-group">
+            <label>Revenue Model <span class="req">*</span></label>
+            <select class="form-control" id="bizRevModel">
+              <option value="">Select model...</option>
+              <option>Subscription (SaaS)</option>
+              <option>Freemium</option>
+              <option>Transaction / Commission</option>
+              <option>Direct Sales</option>
+              <option>Licensing</option>
+              <option>Advertising</option>
+              <option>Service Retainer</option>
+              <option>Marketplace</option>
+              <option>Hybrid</option>
+            </select>
+            <span class="error-msg">Please select a revenue model.</span>
+          </div>
+        </div>
+        <div class="form-row two-col">
+          <div class="form-group">
+            <label>Expected Monthly Revenue (Year 1, USD)</label>
+            <input type="number" class="form-control" id="bizRevenue" placeholder="e.g. 15000" />
+          </div>
+          <div class="form-group">
+            <label>Team Size</label>
+            <select class="form-control" id="bizTeam">
+              <option value="">Select...</option>
+              <option>Solo founder</option>
+              <option>2–5 people</option>
+              <option>6–15 people</option>
+              <option>16–50 people</option>
+              <option>50+ people</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-nav">
+          <button class="btn btn-outline" onclick="prevStep(3)"><i class="fa-solid fa-arrow-left"></i> Back</button>
+          <button class="btn btn-primary" onclick="nextStep(3)">Review & Generate <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <!-- STEP 4 — Review + Generate -->
+      <div class="step-pane" id="step-4">
+        <div class="step-title">Review & Generate</div>
+        <p class="step-desc">Everything looks good? Hit the button and we'll generate your business plan instantly.</p>
+        <div id="reviewSummary" style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:var(--radius-md);padding:20px;margin-bottom:8px;">
+        </div>
+        <div class="form-nav" style="margin-top:20px;">
+          <button class="btn btn-outline" onclick="prevStep(4)"><i class="fa-solid fa-arrow-left"></i> Back</button>
+          <div></div>
+        </div>
+
+        <!-- Generate Button -->
+        <button class="btn-generate" id="generateBtn" onclick="generatePlan()">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          Generate My Business Plan
+        </button>
+
+        <!-- Loading State -->
+        <div class="loading-overlay" id="loadingOverlay">
+          <div class="spinner"></div>
+          <div class="loading-text">Crafting your business plan…</div>
+          <div class="loading-steps" id="loadingSteps">
+            <div class="load-step" id="ls1"><i class="fa-solid fa-circle"></i> Analysing business profile…</div>
+            <div class="load-step" id="ls2"><i class="fa-solid fa-circle"></i> Researching market landscape…</div>
+            <div class="load-step" id="ls3"><i class="fa-solid fa-circle"></i> Building financial projections…</div>
+            <div class="load-step" id="ls4"><i class="fa-solid fa-circle"></i> Writing executive summary…</div>
+            <div class="load-step" id="ls5"><i class="fa-solid fa-circle"></i> Finalising marketing strategy…</div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /form-card -->
+  </div>
+</section>
+
+<!-- ===================================
+     BUSINESS PLAN OUTPUT
+=================================== -->
+<section id="plan-output">
+  <div class="container">
+    <div class="plan-wrapper" id="planWrapper">
+      <!-- Dynamically injected -->
+    </div>
+  </div>
+</section>
+
+<!-- ===================================
+     FOOTER
+=================================== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:4px;">
+          <div class="logo-icon"><i class="fa-solid fa-flask-vial"></i></div>
+          Your Business Consultant
+        </div>
+        <p>Building Smart Solutions for Modern Businesses. Your growth is our mission.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" class="social-btn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-btn"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">Business Strategy</a></li>
+          <li><a href="#">Data Analysis</a></li>
+          <li><a href="#">IT Consulting</a></li>
+          <li><a href="#">Corporate Training</a></li>
+          <li><a href="#">AI Integration</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#">Case Studies</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@yourbusinessconsultant.com"><i class="fa-solid fa-envelope" style="margin-right:6px;"></i>hello@yourbusinessconsultant.com</a></li>
+          <li><a href="tel:+2340807081037"><i class="fa-solid fa-phone" style="margin-right:6px;"></i>+2340807081037 </a></li>
+          <li><a href="#"><i class="fa-solid fa-location-dot" style="margin-right:6px;"></i>No. 13 kamba close kaduna Nigeria</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 <span>Your Business Consultant</span>. All rights reserved.</p>
+      <p>Privacy Policy · Terms of Service</p>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <i class="fa-solid fa-arrow-up"></i>
+
+  
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
